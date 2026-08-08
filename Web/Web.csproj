@@ -6,4 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\src\OverlyComplicated.Arcanum\OverlyComplicated.Arcanum.csproj" />
+  </ItemGroup>
+
 </Project>
